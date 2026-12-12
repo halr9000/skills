@@ -18,6 +18,8 @@ Add `-g` to install for your user account. To browse the pack from a terminal, r
 
 **[Design Gift Boxes](skills/design-gift-boxes/SKILL.md)**
 
-Design a 3D-printed gift box around the way someone opens it. The skill covers concept boards, printed closures and cut-filament pins, snap-in ornament, CAD proofs, and an editable Bambu Studio 3MF with an offline print and assembly guide. Bring a CAD tool, the actual printer profile, and Bambu Studio for the final plate checks.
+Design a 3D-printed gift box around the way someone opens it. Model and check the riskiest joint first in build123d, then finish the box and slice it with the intended printer profile. The handoff includes editable CAD, a CAD proof, and an offline print and assembly guide with a link to the editable slicer project when supported.
+
+The [CAD setup guide](skills/design-gift-boxes/references/cad-setup.md) covers the text-to-CAD companion and how to use build123d in your own Python environment.
 
 For layered filament artwork on a lid or insert, use [Filament Studio](https://github.com/halr9000/filament-studio).
