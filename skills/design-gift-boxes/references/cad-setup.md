@@ -6,9 +6,8 @@ Use [build123d](https://build123d.readthedocs.io/en/stable/) for editable, param
 
 ## Start CAD
 
-1. Discover the text-to-CAD `cad` skill and check whether `cad --version` works. If both are ready, read its setup instructions and run the first useful build123d part or joint. Let that skill handle the environment, viewer, geometry checks, and exports. `cad run` detects `import build123d` and uses uv to provision it in its managed environment.
-2. If the skill or CLI is missing, recommend installing or finishing setup for [text-to-CAD](https://github.com/earthtojake/text-to-cad) before CAD. Say what is missing and explain that it supplies the build123d environment and viewer. Let the user handle installation. Continue with the brief and concepts while they decide. If they choose to proceed without the pack, use their project Python environment with build123d.
-3. Keep the gift-box decisions here. This skill sets the opening gesture, fit and print requirements, proof, and editable slicer handoff. Follow the companion skill for CAD commands when using it. Use the intended slicer for plates, profiles, and color assignments.
+1. Use build123d in the project's Python environment. Follow the linked build123d docs for installation and exports. Open the exports in a local viewer to inspect the geometry, then use the intended slicer for plates, profiles, and color assignments.
+2. If the user prefers [text-to-CAD](https://github.com/earthtojake/text-to-cad), check for its `cad` skill and run `cad --version`. Follow its setup instructions for the managed build123d environment, viewer, and exports. Either setup can start with the first useful part or joint.
 
 - The text-to-CAD `cad` skill covers build123d parameters, posing, interference checks, and exports. It can also flag thin walls, overhangs, and bridges in exported STLs from other CAD tools. Check the part in its print orientation. Pose other moving parts explicitly when a gate or lock changes joint travel. Check that the exported mesh preserves critical clearances.
 - Reach for `print3d` only when an OrcaSlicer or G-code handoff is needed.

@@ -8,7 +8,7 @@ project name/
   guide.html
   README.md
   cad/
-    project name - v02.scad
+    project name - v02.py
     validation/
   images/
     project name - concepts - v01.jpg

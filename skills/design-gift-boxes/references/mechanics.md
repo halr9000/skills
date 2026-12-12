@@ -16,6 +16,8 @@ Use a generous root fillet, a gradual lead-in, a beam long enough to flex, and w
 
 If making a fit sample, measure the actual mating dimensions. As a *coupon sweep* for a small 0.4 mm-nozzle FDM slip fit, try 0.15 / 0.25 / 0.35 mm gap **per side** (0.30 / 0.50 / 0.70 mm total width). Add a looser option if the path is long or printers vary. Test detent projection independently of the running clearance. Print face, axes, line widths, first-layer treatment and materials must match the final pair. For a 1.75 mm filament hinge, measure the pin, if sampling, print candidate bores in the real orientation (e.g. 1.95, 2.10, 2.25 mm for a 1.75 mm pin), check fold/stop positions, and trap pin ends. These numbers are experiments, not defaults for every printer.
 
+When an exterior view hides a snap, show a section through the seated catch and a view or arrow that explains insertion. If you print a fit sample for two-sided inlays, reproduce the full stack with both panels, their catches, and the intervening wall. Check that both catches engage and both faces sit flush when assembled.
+
 ## Supports, finish, and ergonomics
 
 - Mark the show face, finger contacts, seam, print-bed face and hidden faces for *each part*. Test reach and grip when closed, partially open, and loaded. Locate thumb scoops, knurling or flutes at the contact, with a stable opposing grasp; avoid sharpness, pinch points and exposed catches. Include a way to retrieve the cash without tweezers.
@@ -31,7 +33,7 @@ If making a fit sample, measure the actual mating dimensions. As a *coupon sweep
 
 ## Validation and sources
 
-Check cross-sections, interference (include one intentional failure pose), insertion sweep, relief seating, loading, stops and reach; verify printed fit, feel, cycling and retention before describing it as proven. A successful slice does not prove mechanical fit.
+Record the CAD, slicer, and physical checks separately. In CAD, check cross-sections, interference (including one intentional failure pose), insertion sweep, relief seating, loading, stops, and reach. Record what the slicer produced on the final plate. Mark physical fit as untested until you have checked seating, feel, cycling, and retention on printed parts.
 
 - [Covestro snap-fit guide](https://solutions.covestro.com/-/media/covestro/solution-center/brands/downloads/imported/1556891135.pdf) and [Formlabs printed snap-fits](https://formlabs.com/blog/designing-3d-printed-snap-fit-enclosures/): fillets, strain and load path. Do not transfer molded-resin or resin-printer tolerances directly to FDM.
 - [Prusa design for FDM](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135), [bridge tuning](https://help.prusa3d.com/article/poor-bridging_1802) and [support guidance](https://help.prusa3d.com/article/support-material_1698): orientation, short bridging and accessibility.

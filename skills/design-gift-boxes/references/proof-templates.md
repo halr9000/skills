@@ -12,6 +12,10 @@ Use plain words and the actual part names. If a line could fit any box, cut it o
 
 Start at 1440 × 1080 and let the content set the height. Use the same scale and lighting when comparing directions. Identify each by its short name. Show the closed shape and an open or action view where it clarifies the gesture. Add a gesture caption or palette swatches if the image needs them. Label intentional differences in size or proportion. Use the concept filename or guide context to identify concept art. Put print and assembly tradeoffs in the accompanying message.
 
+## Motif check
+
+Pick two or three shapes that make the motif recognizable. Model one focal detail at its final dimensions. Compare its silhouette, relief, and color boundaries with the references at the size it will appear on the box. Make sure the defining shapes still read before repeating the detail or modeling the second face of a lid.
+
 ## CAD proof
 
 Start at 1440 × 1200. Use the actual exported meshes and assigned print colors. Show the closed box large, then choose the open view, assembly view, orthographic view or cutaway that best shows the motion or changed joint. For revisions, match the earlier camera and palette when that makes the change easier to see. Use arrows to show actual movement or insertion, and place labels beside the snap, stop or pin being described.
