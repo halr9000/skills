@@ -20,6 +20,6 @@ Add `-g` to install for your user account. To browse the pack from a terminal, r
 
 Design a 3D-printed gift box around the way someone opens it. Check the riskiest joint in build123d and review a sample of the artwork at finished size. Compare color options in the slicer before handing over editable CAD, a CAD proof, and an offline print and assembly guide.
 
-The [CAD setup guide](skills/design-gift-boxes/references/cad-setup.md) covers build123d in your own Python environment and the optional text-to-CAD companion.
+Use the [printed-joint guide](skills/design-gift-boxes/references/mechanics.md) to choose how a lid closes, how trim attaches, and what a fit sample needs to reproduce. The [CAD setup guide](skills/design-gift-boxes/references/cad-setup.md) covers build123d in your own Python environment and the optional text-to-CAD companion.
 
 For layered filament artwork on a lid or insert, use [Filament Studio](https://github.com/halr9000/filament-studio).
