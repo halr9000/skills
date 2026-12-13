@@ -22,4 +22,6 @@ Design a 3D-printed gift box around the way someone opens it. Check the riskiest
 
 Use the [printed-joint guide](skills/design-gift-boxes/references/mechanics.md) to choose how a lid closes, how trim attaches, and what a fit sample needs to reproduce. The [CAD setup guide](skills/design-gift-boxes/references/cad-setup.md) covers build123d in your own Python environment and the optional text-to-CAD companion.
 
+For lids that glide with resistance, click into place, or open with a button or dial, see [tactile closures](skills/design-gift-boxes/references/tactile-closures.md).
+
 For layered filament artwork on a lid or insert, use [Filament Studio](https://github.com/halr9000/filament-studio).
