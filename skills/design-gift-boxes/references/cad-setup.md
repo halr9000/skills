@@ -6,12 +6,11 @@ Use [build123d](https://build123d.readthedocs.io/en/stable/) for editable, param
 
 ## Start CAD
 
-1. Use build123d in the project's Python environment. Follow the linked build123d docs for installation and exports. Open the exports in a local viewer to inspect the geometry, then use the intended slicer for plates, profiles, and color assignments.
-2. If the user prefers [text-to-CAD](https://github.com/earthtojake/text-to-cad), check for its `cad` skill and run `cad --version`. Follow its setup instructions for the managed build123d environment, viewer, and exports. Either setup can start with the first useful part or joint.
+Use build123d in the project's Python environment. Follow the linked build123d docs for installation and exports. Open the exports in a local viewer to inspect the geometry, then use the intended slicer for plates, profiles, and color assignments.
 
-- The text-to-CAD `cad` skill covers build123d parameters, posing, interference checks, and exports. It can also flag thin walls, overhangs, and bridges in exported STLs from other CAD tools. Check the part in its print orientation. Pose other moving parts explicitly when a gate or lock changes joint travel. Check that the exported mesh preserves critical clearances.
-- Reach for `print3d` only when an OrcaSlicer or G-code handoff is needed.
-- Reach for `render` only when a cutaway or motion sequence would explain construction. Use a CAD view for a routine proof.
+If the user selects their installed text-to-CAD companion for this project, use that local setup for modeling and exports. If it is missing, continue with build123d. Installation or updates to the companion are a separate user choice.
+
+Check the part in its print orientation. Pose other moving parts explicitly when a gate or lock changes joint travel. Check that the exported mesh preserves critical clearances. Use a CAD view for a routine proof and a cutaway or motion sequence when it explains construction.
 
 ## First run
 

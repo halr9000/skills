@@ -19,5 +19,5 @@ A credit-card-size gift card uses an 85.60 × 53.98 mm footprint. [Worldline gif
 ## Check usable space and outside size
 
 1. Model the contents in the packed orientation using their largest dimensions, including sleeves, pads, protrusions, and the full stack height. Add space to insert and retrieve the gift. For flat items, a local scoop or ribbon can give better access than oversizing the whole tray.
-2. Check the smallest clear opening and usable depth with the lid closed. Include corner radii, ribs, lid lips, and latch travel. Check the path out with the lid open and the box held as intended.
+2. Check the smallest clear opening and usable depth with the lid closed. Include actual item corners, ribs, lid lips, and latch travel. Move the item through insertion and removal in CAD when the opening is close to its size. Check the grip along that path. A flat card may need finger room along both long edges for a pinch grip. State whether the retail backing fits when the design is sized around a bare item.
 3. Keep the cavity dimensions and outer envelope explicit in CAD. Derive the outside from walls, floor, lid, and any protruding hinge or pull. If the outside is capped, check which presets still fit after those features are included. Report both dimensions and any assumed contents size.

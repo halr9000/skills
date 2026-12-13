@@ -14,12 +14,14 @@ Start at 1440 × 1080 and let the content set the height. Use the same scale and
 
 ## Motif check
 
-Pick two or three shapes that make the motif recognizable. Model one focal detail at its final dimensions. Compare its silhouette, relief, and color boundaries with the references at the size it will appear on the box. Make sure the defining shapes still read before repeating the detail or modeling the second face of a lid.
+Pick two or three shapes that make the motif recognizable. Use the approved concept and a primary reference for the subject when available. Model one focal detail at its final dimensions and make a proof from that geometry. Compare its silhouette, relief, and color boundaries at the size they will appear on the box. Check appearance separately from CAD clearance and slicer results. Revise the detail if the defining features are lost before repeating it or finishing the full slice.
 
 ## CAD proof
 
 Start at 1440 × 1200. Use the actual exported meshes and assigned print colors. Show the closed box large, then choose the open view, assembly view, orthographic view or cutaway that best shows the motion or changed joint. For revisions, match the earlier camera and palette when that makes the change easier to see. Use arrows to show actual movement or insertion, and place labels beside the snap, stop or pin being described.
 
 Put print settings and estimates by the print file in the guide. Include dimensions on the proof when they help the reader judge scale. Label estimated optical colors when they affect a choice. Check claims about fit and travel against the CAD and any physical tests.
+
+When access is tight, show the contents in the open CAD proof. Pick a view that makes the grasp or removal path visible.
 
 Add the current proof to the [project guide](project-layout.md) with its matching CAD and print revision.
