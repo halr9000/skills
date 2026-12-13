@@ -18,9 +18,9 @@ Add `-g` to install for your user account. To browse the pack from a terminal, r
 
 **[Design Gift Boxes](skills/design-gift-boxes/SKILL.md)**
 
-Design a 3D-printed gift box around the way someone opens it. Check the riskiest joint in build123d and review a sample of the artwork at finished size. Compare color options in the slicer before handing over editable CAD, a CAD proof, and an offline print and assembly guide.
+Design a 3D-printed gift box around the way someone opens it. Use the [size presets](skills/design-gift-boxes/references/sizing.md) for gift cards, folded cash, jewelry, and small keepsakes. Check the riskiest joint in build123d and review a sample of the artwork at finished size. Compare color options in the slicer before handing over editable CAD, a CAD proof, and an offline print and assembly guide.
 
-Use the [printed-joint guide](skills/design-gift-boxes/references/mechanics.md) to choose how a lid closes, how trim attaches, and what a fit sample needs to reproduce. The [CAD setup guide](skills/design-gift-boxes/references/cad-setup.md) covers build123d in your own Python environment and the optional text-to-CAD companion.
+Use the [printed-joint guide](skills/design-gift-boxes/references/mechanics.md) to choose how a lid closes and how trim attaches. If a lid prints loose, [check the fit with a small sample](skills/design-gift-boxes/references/mechanics.md#fit-check-before-a-full-lid) before reprinting it. The [CAD setup guide](skills/design-gift-boxes/references/cad-setup.md) covers build123d in your own Python environment and the optional text-to-CAD companion.
 
 For lids that glide with resistance, click into place, or open with a button or dial, see [tactile closures](skills/design-gift-boxes/references/tactile-closures.md).
 
