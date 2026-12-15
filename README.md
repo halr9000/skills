@@ -18,7 +18,7 @@ Add `-g` to install for your user account. To browse the pack from a terminal, r
 
 **[Design Gift Boxes](skills/design-gift-boxes/SKILL.md)**
 
-Design a 3D-printed gift box around the way someone opens it. Use the [size presets](skills/design-gift-boxes/references/sizing.md) for gift cards, folded cash, jewelry, and small keepsakes. Check the riskiest joint in build123d and [review the modeled artwork at finished size](skills/design-gift-boxes/references/proof-templates.md#motif-check). Compare color options in the slicer before handing over editable CAD and the print project.
+Design a 3D-printed gift box around the way someone opens it. [Explore print-in-place mechanisms](skills/design-gift-boxes/references/printable-examples.md#touch-references) for a dial that clicks into alignment, a rolling tread or an iris that frames the gift. Use the [size presets](skills/design-gift-boxes/references/sizing.md) for gift cards, folded cash, jewelry, and small keepsakes. Check the riskiest joint in build123d and [review the modeled artwork at finished size](skills/design-gift-boxes/references/proof-templates.md#motif-check). Compare color options in the slicer before handing over editable CAD and the print project.
 
 Each model opens in a browser from `index.html`. The gallery starts with the latest render and can include concept art and a rotatable 3D preview. The page lists print settings, filament colors, plate layouts, assembly steps and a dated design log. Each revision links to its files by type, with an icon and a text label.
 
@@ -32,4 +32,4 @@ The [tactile closure guide](skills/design-gift-boxes/references/tactile-closures
 
 The [slicer handoff guide](skills/design-gift-boxes/references/color-and-handoff.md) covers plate sequence, support previews, and layouts that reduce bed clears. The [project layout guide](skills/design-gift-boxes/references/project-layout.md) covers single-part repair plates.
 
-For layered filament artwork on a lid or insert, use [Filament Studio](https://github.com/halr9000/filament-studio).
+For a picture on a flat surface, [choose between an integrated top, a separate lid and a captured inlay](skills/design-gift-boxes/references/color-and-handoff.md#plan-the-artwork-before-cad) before modeling the shell. Use [Filament Studio](https://github.com/halr9000/filament-studio) to preview the picture with your filaments and plan the color changes.

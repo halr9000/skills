@@ -1,8 +1,32 @@
 # Color and Bambu handoff
 
+## Plan the artwork before CAD
+
+When a lid, panel, dial center or interior has a flat field, suggest filament painting if a picture would add something specific. A landscape can continue across a reveal, a portrait can sit inside a locket, or a window can show a different scene after a slide. Decide what the rim crops and what the thumb covers. Keep one focal image. Leave room for fingers, seams and moving parts. For a bold symbol or lettering, compare a simple raised silhouette with one color change.
+
+Draw a section through the artwork in its **print orientation**. A layered filament painting builds face-up on a flat backing. The finished panel can stand vertically, face inward or sit under a lid. Mark the bed, solid backing, first art layer, highest relief, retaining lip and nearest moving surface. Check the following options in order.
+
+| Layout | When it works | Resolve before detailing |
+| --- | --- | --- |
+| Integrated face | A shallow, supported top prints upward and the color schedule suits everything at those heights. | Check what supports the canvas from below. A flat lid with a deep underside rim can leave a broad unsupported ceiling. Check the first continuous skin and the effect of swaps on sidewalls, lettering and flexures. |
+| Separate lid or sliding top | A low, flat-backed lid can carry the image itself. | Print it face-up. Keep rails, stops and the pull in the structural base. Check underside features, hinge direction, lid curl and clearance for the tallest detail through the entire slide. |
+| Captured inlay | The shell is tall, curved, hinged face-down or already prints in place. | Print a thin picture flat and give it a plain border. Locate it on a ledge. Slide it under lips with an end stop, trap it with an existing part or clip a frame over it. Put clips on the frame so the picture need not bend. Verify insertion, anti-rattle support, retention and a removal path when needed. |
+
+A hinged box printed open with both cavities facing up puts the outside of the lid against the bed. Use a flat first-layer graphic there if solid color shapes suit the design. For a layered picture, reserve a recess instead. Check the roof over that recess for bridging or make a through-window with a rear seat and insert the picture from inside.
+
+For a tall shell with a late color change, start with the shallow lid or inlay. With a conventional prime tower, even a few late changes can require a tower reaching the last change. A short picture on the same plate as a tall shell can still trigger extra swaps as the shell returns to its own color on each shared layer. Slice the picture separately first. Batch pictures with identical layer schedules and compatible backing heights. Compare the complete jobs, including the frame, extra bed clear and joining work.
+
+Bambu Studio documents an experimental [No sparse layers option](https://github.com/bambulab/BambuStudio/releases/tag/v02.08.02.60) that can shorten a tower when changes occur high up. Where the installed version and placement permit it, compare a second slice. Inspect travel, print time and the risk of ooze on the picture. Keep the ordinary layout as the baseline. Manual pauses can suit a few whole-layer changes when someone will attend the printer.
+
+Before cutting the pocket, get the exported panel dimensions, backing thickness, highest point, palette order and layer schedule. Keep the backing color and thickness used for the optical proof. Account for the deepest part of the recess in the payload envelope. Leave a clear margin under the lip so it cannot hide the image. If the picture moves onto a different base, recalculate every change from the new sliced heights, including the first layer. Check the actual preview at the first and last colored extrusion. A detached image’s layer numbers seldom transfer directly to a raised surface.
+
+When the split would change the silhouette or attachment, slice a plain shell and a representative art stack before sculpting the details. Keep the intended footprint and change heights. Use that estimate to choose the layout, then verify the finished project.
+
+For a close decision, show the same crop at finished size in both versions. Name the visible detail at stake and the cost of keeping it. A color boundary that defines an eye or separates overlapping petals can justify an extra pass. Protect that detail when cutting waste elsewhere.
+
 ## Select the color strategy for each visible surface
 
-1. **Optical filament painting (photo or illustration).** Use [Filament Studio](https://github.com/halr9000/filament-studio) if available. Read its README and documented API before automating; otherwise use the UI. Use the actual palette, set scale and crop, check the optical proof, export at intended size, and check the real layer changes in Bambu Studio. Test a stepped thickness swatch for uncharacterized translucent filaments, with the same colors, order and layer height. Don't promise swatch RGB equals transmitted color.
+1. **Optical filament painting (photo or illustration).** Use [Filament Studio](https://github.com/halr9000/filament-studio) if available. Read its README and documented API before automating; otherwise use the UI. Use the available filament palette, set scale and crop, check the optical proof, export at intended size, and check the real layer changes in Bambu Studio. Test a stepped thickness swatch for uncharacterized translucent filaments, with the same colors, order and layer height. A spool’s display color alone cannot predict how much light passes through each layer.
 2. **Sculpted relief with Z-banded color.** Model from the selected reference: valleys, slopes, crests and restrained accent peaks. A whole-layer swap changes *all* features at that height. Make the plaque face-up on its own plate, or isolate it so the swaps cannot recolor the main shell. Set the transitions on actual sliced layer boundaries including first-layer thickness. Verify that the accent tops have real extrusion, not just an isolated pixel in the render.
 3. **Same-height colors.** Use assigned CAD subparts or Bambu Painting when edge definition or color placement justifies the expense. Alternatively, snap in flat color inserts, print a contrast pull as a part, or change the shell's color at a sculpted belt line. Align each part's color with how it is seen and handled. Use compatible materials; do not infer special-effect or filled filaments are safe in the nozzle or AMS.
 
