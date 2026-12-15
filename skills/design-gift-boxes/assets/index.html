@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@@title@@</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#312929;--plum:#663456;--line:#ddd6ce;--quiet:#685f59;background:#fcfaf6;color:var(--ink);font:106%/1.55 "Segoe UI",sans-serif;scrollbar-color:var(--quiet) transparent}
+::selection{background:#ecd4df}
+body{margin:0 auto;width:min(1140px,90%);padding:4vw 0 6rem;overflow-wrap:anywhere}
+a{color:var(--plum);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #146e74;outline-offset:4px}
+header,section,.row{display:grid;grid-template-columns:54fr 40fr;gap:6%;align-items:center}
+figure,h1,h2,p{margin:0}
+h1,h2{font:normal clamp(2.5rem,4.9vw,4rem)/1.03 Georgia,serif;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:2rem}
+p{margin:1rem 0;max-width:68ch}
+figure{min-width:0}
+#stage{display:block;background:#eeeae3;border-radius:14px;overflow:hidden}
+#hero,canvas{display:block;width:100%;aspect-ratio:1.105;object-fit:contain}
+canvas{touch-action:none;cursor:grab}
+nav,.colors{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+button{width:clamp(48px,14%,82px);aspect-ratio:1.2;border:0;border-radius:7px;padding:0;background:#eeeae3;color:var(--plum);cursor:pointer;font:600 1rem "Segoe UI",sans-serif;overflow:hidden}
+button img{width:100%;height:100%;object-fit:cover;display:block}
+button[aria-pressed=true],button:hover{box-shadow:0 0 0 2px #fcfaf6,0 0 0 4px var(--plum)}
+figcaption,small,time{display:block;color:var(--quiet);font-size:.86rem;font-variant-numeric:tabular-nums;margin-top:.6rem;font-weight:400}
+.primary{display:inline-block;padding:.72rem 1.25rem;margin:.55rem .6rem .35rem 0;background:var(--plum);color:white;border-radius:7px;font-weight:600;text-decoration:none}
+.primary:hover{background:#49223c}
+section,main>details{margin-top:3rem;padding-top:2rem;border-top:1px solid var(--line)}
+section{grid-template-columns:24fr 70fr;align-items:start}
+section p:first-child,ol{margin-top:0}
+.row{grid-template-columns:22fr 74fr;gap:4%;padding:1rem 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row:last-child{border:0}
+time,.row small{margin:0}
+.colors{margin:1.2rem 0;gap: .5rem 1.3rem;font-size:.92rem}
+i{display:inline-block;border-radius:50%;width:.9rem;height:.9rem;margin-right:.45rem;vertical-align:-.08rem;border:1px solid #0002}
+summary{cursor:pointer;color:var(--plum);font-weight:600;padding:.7rem 0}
+ol{padding-left:1.5rem}li{padding-left:.65rem;margin-bottom:1rem}li::marker{color:var(--plum);font-weight:700}
+@media(max-width:800px){header,section{display:flex;flex-direction:column;align-items:stretch;gap:1.4rem}header>div{display:contents}h1{order:-1}header{gap:.8rem}header p{margin:0}section{margin-top:2rem}.primary{margin:0;width:fit-content}.row{grid-template-columns:1fr;gap:.3rem}}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:.65rem 1.4rem;margin:1.4rem 0}
+dl div{border-top:1px solid var(--line);padding-top:.45rem}
+dt{font-size:.82rem;color:var(--quiet)}
+dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.colors{display:grid;grid-template-columns:1fr 1fr;font-size:.88rem;gap:.5rem}
+.description{max-width:74ch;margin:2rem 0;font-size:1.08rem}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem}
+@media(max-width:800px){main{display:flex;flex-direction:column}header{display:contents}h1{order:0;margin:1rem 0}figure{order:1}.description{order:2;margin:1rem 0 0}dl,.colors,.actions{order:3}main>section,main>details{order:4}.colors{font-size:.8rem}dl{margin-top:1rem}.actions{margin-top:.5rem}}
+</style>
+<main>
+<header>
+<figure>
+<a id="stage" href="@@first@@"><img id="hero" src="@@first@@" alt="@@alt@@"></a>
+<nav aria-label="Gallery">@@thumbs@@</nav>
+<figcaption aria-live="polite">@@alt@@</figcaption>
+</figure>
+<div><h1>@@title@@</h1>@@meta@@
+<div class="actions">@@action@@</div></div>
+</header>
+<div class="description">@@description@@</div>
+@@body@@
+</main>
+<script>
+const fileLink=document.querySelector('.actions a')
+if(fileLink && ['https:','http:'].includes(location.protocol)){
+ const studio=document.createElement('a')
+ studio.className='primary'
+ studio.textContent='Open in Bambu Studio'
+ studio.href='bambustudio://open?file='+encodeURIComponent(fileLink.href)
+ fileLink.className=''
+ fileLink.before(studio)
+}
+const stage=document.querySelector('#stage'),hero=stage.firstChild,caption=document.querySelector('figcaption')
+const buttons=document.querySelectorAll('nav button')
+buttons.forEach(b=>b.onclick=()=>{
+ const img=b.querySelector('img')
+ if(img){
+ stage.replaceChildren(hero);hero.src=stage.href=img.src;hero.alt=caption.textContent=img.alt
+ }else{stage.removeAttribute('href');showModel()}
+ buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)))
+})
+</script>
+@@viewer@@
+</html>
