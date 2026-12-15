@@ -20,7 +20,7 @@ Add `-g` to install for your user account. To browse the pack from a terminal, r
 
 Design a 3D-printed gift box around the way someone opens it. Use the [size presets](skills/design-gift-boxes/references/sizing.md) for gift cards, folded cash, jewelry, and small keepsakes. Check the riskiest joint in build123d and [review the modeled artwork at finished size](skills/design-gift-boxes/references/proof-templates.md#motif-check). Compare color options in the slicer before handing over editable CAD and the print project.
 
-Each model opens in a browser from `index.html`. The gallery starts with the latest render and can include concept art and a rotatable 3D preview. The page lists print settings, filament colors, plate layouts, assembly steps and a dated design log.
+Each model opens in a browser from `index.html`. The gallery starts with the latest render and can include concept art and a rotatable 3D preview. The page lists print settings, filament colors, plate layouts, assembly steps and a dated design log. Each revision links to its files by type, with an icon and a text label.
 
 The agent uses Python 3.11 or later to [generate the page](skills/design-gift-boxes/references/project-layout.md#generate-the-page) from `source/page.json`. You can view it offline and download the 3MF. When the page and project are hosted together, you can also open the project in Bambu Studio.
 

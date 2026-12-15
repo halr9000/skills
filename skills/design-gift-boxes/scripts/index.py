@@ -19,6 +19,41 @@ def section(title, body):
     return '<section><h2>'+escape(title)+'</h2><div>'+body+'</div></section>' if body else ''
 def steps(items):
     return '<ol>'+''.join('<li>'+escape(x)+'</li>' for x in items)+'</ol>' if items else ''
+# Each type has a fixed reading order, label and 24px line icon.
+resources = {
+    'art': ('Concept art', 'M4 20l1-5L17 3l4 4L9 19z M14 6l4 4 M5 15l4 4'),
+    'renders': ('Render', 'M3 4h18v16H3z M3 17l5-5 4 4 3-3 6 6 M15 8h1v1h-1z'),
+    'model': ('Model', 'M12 2l9 5v10l-9 5-9-5V7z M3 7l9 5 9-5 M12 12v10'),
+    'project': ('Print project', 'M6 9V3h12v6 M6 17H3V9h18v8h-3 M6 14h12v7H6z M17 11.5h1'),
+    'source': ('Source', 'M7 7l-5 5 5 5 M17 7l5 5-5 5 M14 4l-4 16'),
+    'checks': ('Checks', 'M5 3h14v18H5z M8 12l3 3 5-6'),
+    'file': ('File', 'M6 3h8l5 5v13H6z M14 3v5h5'),
+}
+
+def log_links(paths, version):
+    entries=[]
+    for path in dict.fromkeys(paths):
+        f=file(path)
+        folder=path.split('/')[0]
+        ext=f.suffix[1:].upper()
+        kind=folder if folder in ('art','renders','source','checks') else 'file'
+        if folder=='models':
+            kind='project' if ext=='3MF' else 'model'
+        subject=re.sub(r'^v[0-9]{2}-', '', f.stem).replace('-', ' ').replace('_', ' ')
+        entries.append((kind,subject,ext,path))
+    links=[]
+    for kind,subject,ext,path in sorted(entries,key=lambda x:list(resources).index(x[0])):
+        label,stroke=resources[kind]
+        multiple=sum(e[0]==kind for e in entries)>1
+        if kind=='renders' or kind=='file' or multiple or (kind=='project' and re.search(r'\b(sample|repair)\b',subject,re.I)):
+            if subject.casefold()!=label.casefold():
+                label+=' · '+subject[:1].upper()+subject[1:]
+        if kind in ('project','model','file') and ext:
+            label+=' · '+ext
+        icon=f'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="{stroke}"/></svg>'
+        links.append(f'<a href="{quote(path)}" aria-label="{escape(label)}, {version}">{icon}<span>{escape(label)}</span></a>')
+    return '<div class="resources">'+''.join(links)+'</div>' if links else ''
+
 log = data['log']
 previous = 0
 history = []
@@ -28,8 +63,8 @@ for version, stamp, change, *paths in log:
     dt = datetime.datetime.fromisoformat(stamp)
     assert dt.tzinfo and (not history or dt>=last), stamp
     last=dt
-    refs = ' · '.join(link(p,Path(p).stem.removeprefix(version+'-').replace('-',' ')) for p in paths)
-    history.insert(0,(f'<time datetime="{escape(stamp)}">{version} · {dt:%d %b %Y, %H:%M %Z}</time>',escape(change)+('<br>'+refs if refs else '')))
+    refs = log_links(paths, version)
+    history.insert(0,(f'<div><strong>{version}</strong><time datetime="{escape(stamp)}" title="{escape(stamp)}">{dt:%d %b %Y, %H:%M}</time></div>',escape(change)+refs))
 def current(path, folder):
     assert path.startswith(folder+'/'+version+'-'),path
     return file(path,folder)
