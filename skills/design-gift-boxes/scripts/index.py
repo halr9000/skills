@@ -45,7 +45,7 @@ def log_links(paths, version):
     for kind,subject,ext,path in sorted(entries,key=lambda x:list(resources).index(x[0])):
         label,stroke=resources[kind]
         multiple=sum(e[0]==kind for e in entries)>1
-        if kind=='renders' or kind=='file' or multiple or (kind=='project' and re.search(r'\b(sample|repair)\b',subject,re.I)):
+        if kind=='file' or multiple or (kind=='project' and re.search(r'\b(sample|repair)\b',subject,re.I)):
             if subject.casefold()!=label.casefold():
                 label+=' · '+subject[:1].upper()+subject[1:]
         if kind in ('project','model','file') and ext:
