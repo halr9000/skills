@@ -36,6 +36,19 @@ Start with a successful print from the same machine when available. Identify the
 - Match the mechanism before borrowing dimensions. A printed vertical pivot with two spaced supports behaves differently from a loose filament pin through horizontal holes. Check each interface that can move and the leverage at the grip. Preserve good spring action when changing guidance.
 - Record the nominal dimensions and the user's observations separately. Distinguish embedded project defaults from settings confirmed on the actual print. Keep private references in the project. Reuse the closest fit and test only the remaining uncertainty. If the mechanism or scale differs, carry over the bearing arrangement first and verify clearance on the new geometry.
 
+## Bambu PLA starting points
+
+The reference prints were evaluated by hand on a Bambu Lab P1S. Their saved projects include P1S, P2S and A1 profiles for PLA with a 0.4 mm nozzle. Try the same starting dimensions on similar setups. The P2S and A1 profiles identify the source files. Physical checks on those machines remain separate.
+
+| Joint | Starting dimension | What to check |
+|---|---|---|
+| Vertical print-in-place pivot with two spaced bearings | 0.25 mm radial clearance, such as a 3.50 mm shaft in a 4.00 mm bore | Check both bearing ends for rocking and free rotation. |
+| Small captive wheel with sloping retainers | About 0.27 mm per side at the straight guide and perpendicular to the slopes | Check lift and rotation. Recheck roundness at larger diameters. |
+
+These examples come from working assemblies. Measure a horizontal filament hinge separately. For a large ring, [recheck spring travel](tactile-closures.md#compare-the-click-through-the-full-turn) whenever the track changes.
+
+Use “Designed for and validated on a Bambu Lab P1S” on a model page only when that revision was designed for the P1S, printed there and checked for the intended function. State the scope of the check and any other printer profiles supplied. Do not carry that claim from a reference print to a new design.
+
 ## Calibrate a family of joints
 
 Clearance is intentional space in CAD. Measure how far the print departs from CAD separately. For recurring looseness, reuse a small set of printed results by joint type. Keep these records with the printer or project, outside the shared skill.

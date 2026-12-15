@@ -26,7 +26,9 @@ The agent uses Python 3.11 or later to [generate the page](skills/design-gift-bo
 
 Use the [printed-joint guide](skills/design-gift-boxes/references/mechanics.md) to choose how a lid closes and how trim attaches. Check [where both hands grip the box](skills/design-gift-boxes/references/mechanics.md#check-both-hand-positions) before finishing the shape. If you already have a print that feels right, [measure its joints](skills/design-gift-boxes/references/mechanics.md#learn-from-a-print-that-feels-right) and use [fit samples](skills/design-gift-boxes/references/mechanics.md#calibrate-a-family-of-joints) for the dimensions that still need checking. The [CAD setup guide](skills/design-gift-boxes/references/cad-setup.md) covers build123d in your own Python environment. If you prefer a managed build123d setup, [text-to-CAD](https://github.com/earthtojake/text-to-cad) is an optional third-party companion you can review and install separately.
 
-For lids that glide with resistance, click into place, or open with a button or dial, see [tactile closures](skills/design-gift-boxes/references/tactile-closures.md).
+The [Bambu PLA examples](skills/design-gift-boxes/references/mechanics.md#bambu-pla-starting-points) give starting clearances for pivots and captive wheels based on prints checked by hand on a P1S. The source projects include P2S and A1 profiles.
+
+The [tactile closure guide](skills/design-gift-boxes/references/tactile-closures.md) covers sliders, buttons and dials. For a twist lid, [compare where the spring engages and releases](skills/design-gift-boxes/references/tactile-closures.md#compare-the-click-through-the-full-turn) as you turn the ring.
 
 The [slicer handoff guide](skills/design-gift-boxes/references/color-and-handoff.md) covers plate sequence, support previews, and layouts that reduce bed clears. The [project layout guide](skills/design-gift-boxes/references/project-layout.md) covers single-part repair plates.
 

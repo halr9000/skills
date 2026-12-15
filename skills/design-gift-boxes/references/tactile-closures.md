@@ -16,6 +16,14 @@ Decide what the hand should feel at each point in the opening stroke. A friction
 - Set the release angle so the lid lugs clear the rigid shelves. The shelves carry pull-off load when locked. Give the ring a hard stop to limit travel.
 - Tune the gap, follower projection, spring stiffness, and travel for the chosen diameter, material, and print profile. On the printed assembly, check that tilting the box leaves it locked, deliberate rotation releases the lid, and the ring stays captive after repeated cycles.
 
+## Compare the click through the full turn
+
+Identify the specific control the user likes. Overall approval of a multi-function print does not establish a preference for every spring. Section the working faces through the contact height. Compare both directions, the angle before contact, the rise to peak deflection, the length of the loaded stroke and the drop into the next seat.
+
+- A rounded follower between two recessed pockets can run under load for most of the turn. For a light middle stroke with a distinct click at each end, try short, rounded ramps next to the seats and relieve the track between them. Keep separate bearing surfaces to guide the ring. Check that the follower settles into the intended seat and cannot stop at a false lock.
+- A folded spring can follow symmetric teeth in either direction. A ratchet with a steep return face may block reverse travel. Use a reversible profile when the same grip must open and close the box.
+- Check follower reach against the track radius. Tightening a shared bearing surface increases spring deflection unless the contact geometry changes too. Check both extremes of permitted ring shift. Nominal interference alone cannot predict torque. Compare arm length, thickness, bending direction, material, number of simultaneous contacts, ramp slope and grip radius. Keep rigid stops and retention independent of the click.
+
 ## Tune the moving pair
 
 - Give guides enough clearance to move freely. Add drag with a local pad or flexure so guide clearance and drag can be tuned independently. Keep printed texture on finger contacts. For motion that drags only near closed, taper the contact in over the last part of the stroke.
