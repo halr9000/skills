@@ -24,4 +24,6 @@ Use the [printed-joint guide](skills/design-gift-boxes/references/mechanics.md) 
 
 For lids that glide with resistance, click into place, or open with a button or dial, see [tactile closures](skills/design-gift-boxes/references/tactile-closures.md).
 
+The [slicer handoff guide](skills/design-gift-boxes/references/color-and-handoff.md) covers plate sequence, support previews, and layouts that reduce bed clears. The [project layout guide](skills/design-gift-boxes/references/project-layout.md) covers single-part repair plates.
+
 For layered filament artwork on a lid or insert, use [Filament Studio](https://github.com/halr9000/filament-studio).

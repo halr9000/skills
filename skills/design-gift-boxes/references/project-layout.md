@@ -24,6 +24,8 @@ Keep exactly one current print package at the project root once there is a print
 
 Concept boards and CAD have separate version sequences. Match each proof and print package to its CAD revision. Use a numbered edition suffix such as `- r02` for a proof-only revision. When a release is superseded, put its print package, matching proof and source together in `archive/vNN/`. Keep superseded image editions there as applicable. Keep any optional sample linked from the relevant guide section.
 
+When a part fails and its mates are already printed, preserve their interfaces and offer a labeled single-part repair plate. Link it from the repair steps in the guide and list which part revision it replaces, which mates it fits, and what remains physically untested. Keep the current full-box package as the main print link.
+
 ## README
 
 Use this pattern. Update the links when the current release changes. Keep instructions in the guide.

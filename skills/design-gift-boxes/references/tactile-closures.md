@@ -10,6 +10,12 @@ Decide what the hand should feel at each point in the opening stroke. A friction
 | A lever flips between two deliberate positions | Use a pivoted lever with a spring or follower that crosses a peak between two rests. Let a hook on the lever engage a keeper on the lid. | Put hard stops at the ends of travel. Check both stable positions, the force to cross the peak, and finger clearance near the pivot. |
 | A button releases a catch and returns on its own | Guide a captive plunger. Use a flat serpentine spring where thickness is limited and a ramp or lever to move the catch. The housing and keeper carry the closed load. | Check return with the lid tugged lightly, button travel before release, and a stop before the spring bottoms out. Make the button easy to reach with the hand that opens the lid. |
 
+## Captive twist ring with spring detents
+
+- Use open-ended slots in the stationary tray to form curved leaf springs that flex in the plane of the tray. Rounded followers engage pockets in the rotating ring at the locked and release positions. Leave the spring slots open through the print to keep roof bridges clear of the flexures.
+- Set the release angle so the lid lugs clear the rigid shelves. The shelves carry pull-off load when locked. Give the ring a hard stop to limit travel.
+- Tune the gap, follower projection, spring stiffness, and travel for the chosen diameter, material, and print profile. On the printed assembly, check that tilting the box leaves it locked, deliberate rotation releases the lid, and the ring stays captive after repeated cycles.
+
 ## Tune the moving pair
 
 - Give guides enough clearance to move freely. Add drag with a local pad or flexure so guide clearance and drag can be tuned independently. Keep printed texture on finger contacts. For motion that drags only near closed, taper the contact in over the last part of the stroke.
